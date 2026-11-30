@@ -83,12 +83,17 @@ def get_connection_tunnel(conf):
         else:
             logger.info('SSH tunnel is closed for connection "{}"'.format(connection_name))
 
+    ssh_private_key = conf.get('ssh_private_key')
+    if not isinstance(ssh_private_key, str) or not ssh_private_key:
+        raise ValueError('ssh_private_key is required')
+    ssh_private_key = ssh_private_key.replace('\\n', '\n')
+
     tunnel = SSHTunnel(
         name=connection_name,
         ssh_host=conf.get('ssh_host'),
         ssh_port=conf.get('ssh_port'),
         ssh_user=conf.get('ssh_user'),
-        ssh_private_key=conf.get('ssh_private_key').replace('\\n', '\n'),
+        ssh_private_key=ssh_private_key,
         remote_host=conf.get('host'),
         remote_port=conf.get('port'),
         on_close=on_close
