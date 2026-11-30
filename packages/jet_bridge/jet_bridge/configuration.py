@@ -83,7 +83,8 @@ class JetBridgeConfiguration(Configuration):
             'RELEASE_INACTIVE_GRAPHQL_SCHEMAS_TIMEOUT': settings.RELEASE_INACTIVE_GRAPHQL_SCHEMAS_TIMEOUT,
             'DISABLE_AUTH': settings.DISABLE_AUTH,
             'PROXY_REQUEST_ENABLED': settings.PROXY_REQUEST_ENABLED,
-            'FILE_UPLOAD_ENABLED': settings.FILE_UPLOAD_ENABLED
+            'FILE_UPLOAD_ENABLED': settings.FILE_UPLOAD_ENABLED,
+            'SQLITE_DISABLED': settings.SQLITE_DISABLED
         }
 
     def media_safe_path(self, path):
