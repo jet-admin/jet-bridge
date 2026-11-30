@@ -105,6 +105,7 @@ define('disable_auth', default=False, type=bool)
 
 define('proxy_request_enabled', default=False, type=bool)
 define('file_upload_enabled', default=False, type=bool)
+define('sqlite_disabled', default=False, type=bool)
 
 define('sentry_dsn', default='')
 
@@ -236,6 +237,7 @@ DISABLE_AUTH = options.disable_auth
 
 PROXY_REQUEST_ENABLED = options.proxy_request_enabled
 FILE_UPLOAD_ENABLED = options.file_upload_enabled
+SQLITE_DISABLED = options.sqlite_disabled
 
 SENTRY_DSN = options.sentry_dsn
 

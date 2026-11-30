@@ -85,6 +85,7 @@ DISABLE_AUTH = None
 
 PROXY_REQUEST_ENABLED = False
 FILE_UPLOAD_ENABLED = False
+SQLITE_DISABLED = False
 
 
 def set_settings(settings):
