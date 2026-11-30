@@ -6,6 +6,7 @@ from six.moves.urllib_parse import parse_qsl, quote_plus
 from sqlalchemy import MetaData, create_engine
 from sqlalchemy.orm import sessionmaker, scoped_session
 
+from jet_bridge_base import settings
 from jet_bridge_base.automap import automap_base
 from jet_bridge_base.utils.conf import get_connection_only_predicate
 from jet_bridge_base.utils.process import get_memory_usage_human, get_memory_usage
@@ -236,6 +237,9 @@ def sql_create_connection_engine(conf, tunnel):
         raise Exception('Database configuration is not set')
 
     if conf.get('engine') == 'sqlite':
+        if settings.SQLITE_DISABLED:
+            raise Exception('SQLite is disabled')
+
         return create_engine(engine_url)
     elif conf.get('engine') == 'mysql':
         connect_args = {}

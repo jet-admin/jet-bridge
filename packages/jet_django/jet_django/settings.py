@@ -79,6 +79,7 @@ JET_DISABLE_AUTH = getattr(settings, 'JET_DISABLE_AUTH', False)
 
 JET_PROXY_REQUEST_ENABLED = getattr(settings, 'JET_PROXY_REQUEST_ENABLED', False)
 JET_FILE_UPLOAD_ENABLED = getattr(settings, 'JET_FILE_UPLOAD_ENABLED', False)
+JET_SQLITE_DISABLED = getattr(settings, 'JET_SQLITE_DISABLED', False)
 
 try:
     JET_SSO_APPLICATIONS = json.loads(JET_SSO_APPLICATIONS)

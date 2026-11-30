@@ -116,7 +116,8 @@ class JetDjangoConfiguration(Configuration):
             'TRACK_QUERY_HIGH_MEMORY': settings.JET_TRACK_QUERY_HIGH_MEMORY,
             'DISABLE_AUTH': settings.JET_DISABLE_AUTH,
             'PROXY_REQUEST_ENABLED': settings.JET_PROXY_REQUEST_ENABLED,
-            'FILE_UPLOAD_ENABLED': settings.JET_FILE_UPLOAD_ENABLED
+            'FILE_UPLOAD_ENABLED': settings.JET_FILE_UPLOAD_ENABLED,
+            'SQLITE_DISABLED': settings.JET_SQLITE_DISABLED
         }
 
     def get_django_instance(self, model, instance):
