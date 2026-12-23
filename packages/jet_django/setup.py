@@ -15,7 +15,7 @@ def get_install_requires():
     install_requires = [
         'Django',
         'requests',
-        'jet-bridge-base==1.13.10',
+        'jet-bridge-base==1.13.11',
     ]
 
     try:

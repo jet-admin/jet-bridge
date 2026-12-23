@@ -25,7 +25,7 @@ class GenericAPIView(APIView):
         raise NotImplementedError
 
     def get_object(self, request):
-        queryset = self.filter_queryset(request, self.get_queryset(request))
+        queryset = self.get_queryset(request)
         lookup_url_kwarg = self.lookup_url_kwarg or 'pk'
 
         if lookup_url_kwarg not in request.path_kwargs:
